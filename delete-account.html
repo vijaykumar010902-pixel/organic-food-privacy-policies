@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Request deletion of your Organic Food account and associated personal data.">
+
+  <title>Delete Account - Organic Food</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f8f2;
+      color: #263326;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #176b32;
+      color: white;
+      text-align: center;
+      padding: 35px 15px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 30px;
+    }
+
+    header p {
+      margin-bottom: 0;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 35px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    }
+
+    h2 {
+      color: #176b32;
+      margin-top: 25px;
+    }
+
+    ul {
+      padding-left: 25px;
+    }
+
+    .notice {
+      background: #edf7ed;
+      border-left: 4px solid #238b45;
+      padding: 15px;
+      margin: 20px 0;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 7px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    button {
+      background: #176b32;
+      color: white;
+      border: none;
+      padding: 13px 24px;
+      margin-top: 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #105425;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #666;
+    }
+
+    a {
+      color: #176b32;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Organic Food</h1>
+  <p>Pure • Natural • Healthy</p>
+  <h2 style="color:white;">Account Deletion Request</h2>
+</header>
+
+<main>
+
+  <h2>Delete Your Organic Food Account</h2>
+
+  <p>
+    We respect your privacy and give you control over your
+    personal information. If you no longer wish to use
+    Organic Food, you can request deletion of your account
+    and associated personal data.
+  </p>
+
+  <div class="notice">
+    <strong>Important:</strong>
+    Submitting a request does not automatically delete your
+    account. Our team will verify your request and process
+    the deletion.
+  </div>
+
+  <h2>How to Request Account Deletion</h2>
+
+  <ol>
+    <li>Enter the mobile number registered with Organic Food.</li>
+    <li>Provide an email address where we can contact you.</li>
+    <li>Click the Submit Deletion Request button.</li>
+    <li>Your email application will open with a prepared request.</li>
+    <li>Send the email to our support team.</li>
+  </ol>
+
+  <h2>Information That Will Be Deleted</h2>
+
+  <p>Upon successful verification and processing, we will delete:</p>
+
+  <ul>
+    <li>Your registered mobile number and account information.</li>
+    <li>Your user profile and associated personal details.</li>
+    <li>Your uploaded product listings.</li>
+    <li>Your uploaded product photographs.</li>
+    <li>Your associated address and location information.</li>
+    <li>Other personal information associated with your account.</li>
+  </ul>
+
+  <h2>Data Retention</h2>
+
+  <p>
+    We will delete your personal data from our active systems
+    after processing your verified request.
+    Any information that must be retained for legal,
+    regulatory, fraud-prevention or security purposes will
+    be retained only for the applicable period and then deleted.
+  </p>
+
+  <p>
+    Backup retention period: <strong>[Insert your actual backup
+    deletion/retention period before publishing.]</strong>
+  </p>
+
+  <h2>Submit Your Deletion Request</h2>
+
+  <form id="deletionForm">
+
+    <label for="phone">Registered Mobile Number</label>
+    <input
+      type="tel"
+      id="phone"
+      placeholder="Enter your registered mobile number"
+      required
+    >
+
+    <label for="email">Your Email Address</label>
+    <input
+      type="email"
+      id="email"
+      placeholder="Enter your email address"
+      required
+    >
+
+    <label for="message">Additional Information (Optional)</label>
+    <textarea
+      id="message"
+      rows="4"
+      placeholder="Write any additional information here..."
+    ></textarea>
+
+    <button type="submit">
+      Submit Deletion Request
+    </button>
+
+  </form>
+
+  <h2>Contact Us</h2>
+
+  <p>
+    If you have questions about account deletion or your
+    personal information, contact our support team:
+  </p>
+
+  <p>
+    <strong>Email:</strong>
+    <a href="mailto:vijaykumar010902@gmail.com">
+      vijaykumar010902@gmail.com
+    </a>
+  </p>
+
+  <p>
+    <a href="https://vijaykumar010902-pixel.github.io/organic-food-privacy-policy/">
+      View Privacy Policy
+    </a>
+  </p>
+
+</main>
+
+<footer>
+  © 2026 Organic Food. All rights reserved.
+</footer>
+
+<script>
+  document.getElementById("deletionForm")
+    .addEventListener("submit", function(event) {
+
+      event.preventDefault();
+
+      const phone = document.getElementById("phone").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      // Replace with your actual support email.
+      const supportEmail = "vijaykumar010902@gmail.com";
+
+      const subject = "Organic Food - Account Deletion Request";
+
+      const body =
+        "Hello Organic Food Support Team,\n\n" +
+        "I would like to request deletion of my Organic Food account.\n\n" +
+        "Registered Mobile Number: " + phone + "\n" +
+        "Contact Email: " + email + "\n" +
+        "Additional Information: " + message + "\n\n" +
+        "Please verify my request and process account deletion.\n\n" +
+        "Thank you.";
+
+      const mailto =
+        "mailto:" + supportEmail +
+        "?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
+
+      window.location.href = mailto;
+    });
+</script>
+
+</body>
+</html>
